@@ -74,7 +74,7 @@ jobs:
           exit 1
 
       - name: Publish to Galaxy
-        uses: artis3n/ansible_galaxy_collection@ffbca2460a5a1c600b941bbf1536bd61de1c2227 # v3.0.0
+        uses: artis3n/ansible_galaxy_collection@a6d7fa0a05d76ac6d4be8b4dbc8061f24296d186 # v3.1.0
         with:
           api_key: ${{ env.GALAXY_API_KEY }}
 
